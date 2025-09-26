@@ -92,21 +92,21 @@ export default function Home() {
   const projects = [
     {
       id: 1,
-      title: "Movie App",
-      category: "development",
-      image: "movie.png",
-      description: "A Nice Movie App Made In React Using TMDB Api ",
-      tech: ["React", "Tailwind CSS"],
-      link: "https://react-movie-website-xi.vercel.app/",
-    },
-    {
-      id: 2,
-      title: "E‑commerce Monsta Store",
+      title: "E-commerce Monsta Store",
       category: "development",
       image: "monsta.png",
       description: "A E Commerce store with product pages, cart, checkout .",
       tech: ["Next.js", "Tailwind CSS", "Redux"],
       link: "https://next-monsta-website.vercel.app/",
+    },
+    {
+      id: 2,
+      title: "Movie App",
+      category: "development",
+      image: "movie.png",
+      description: "A Nice Movie App Made In React Using TMDB Api ",
+      tech: ["React", "Tailwind CSS"],
+      link: "https://movie-star01.vercel.app/",
     },
     {
       id: 3,
@@ -127,6 +127,33 @@ export default function Home() {
       tech: ["React", "Tailwind CSS"],
       link: "https://spotify-project-chi.vercel.app/",
     },
+    {
+      id: 5,
+      title: "Admin Panel FullStack",
+      category: "development",
+      image: "/admin.png",
+      description: "A Full Stack Project Admin Panel",
+      tech: ["React", "Tailwind CSS"],
+      link: "https://admin-panel-ten-ruby.vercel.app/dashboard",
+    },
+    {
+      id: 6,
+      title: "DevNotesHub",
+      category: "development",
+      image: "/devnote.png",
+      description: "Your Ultimate Developer Notes & Resources",
+      tech: ["Next.js", "Tailwind CSS", "Redux"],
+      link: "https://devnoteshub-next.vercel.app/",
+    },
+    {
+      id: 7,
+      title: "MyBell Website",
+      category: "development",
+      image: "/mybell.png",
+      description: "Smart Website for Modern Users",
+      tech: ["Next.js", "Tailwind CSS", "Context API"],
+      link: "https://mybell-website-nextjs.vercel.app/",
+    }
   ];
 
   const filteredProjects =
@@ -212,9 +239,8 @@ export default function Home() {
     <>
       {/* succes alert */}
       <div
-        className={`fixed inset-0 bottom-4 z-50 ${
-          alertOpen.open ? "block" : "hidden"
-        }`}
+        className={`fixed inset-0 bottom-4 z-50 ${alertOpen.open ? "block" : "hidden"
+          }`}
       >
         <Alert
           variant={alertOpen.type === "success" ? "success" : "destructive"}
@@ -248,9 +274,8 @@ export default function Home() {
 
       {/* loading */}
       <div
-        className={`fixed bg-black/50 inset-0 z-50 ${
-          loading ? "block" : "hidden"
-        }`}
+        className={`fixed bg-black/50 inset-0 z-50 ${loading ? "block" : "hidden"
+          }`}
       >
         <div className="flex items-center justify-center h-screen">
           <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-white"></div>
@@ -271,11 +296,10 @@ export default function Home() {
                 <button
                   key={item.id}
                   onClick={() => smoothScrollTo(item.id)}
-                  className={`px-4 py-2 text-sm font-medium rounded-lg transition-colors ${
-                    activeSection === item.id
-                      ? "bg-blue-50 text-blue-600"
-                      : "text-gray-600 hover:text-blue-600 hover:bg-gray-50"
-                  }`}
+                  className={`px-4 py-2 text-sm font-medium rounded-lg transition-colors ${activeSection === item.id
+                    ? "bg-blue-50 text-blue-600"
+                    : "text-gray-600 hover:text-blue-600 hover:bg-gray-50"
+                    }`}
                 >
                   {item.label}
                 </button>
@@ -557,21 +581,19 @@ export default function Home() {
               <div className="flex justify-center mt-8 space-x-4">
                 <button
                   onClick={() => setActiveTab("all")}
-                  className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${
-                    activeTab === "all"
-                      ? "bg-blue-600 text-white"
-                      : "bg-white text-gray-700 hover:bg-gray-100"
-                  }`}
+                  className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${activeTab === "all"
+                    ? "bg-blue-600 text-white"
+                    : "bg-white text-gray-700 hover:bg-gray-100"
+                    }`}
                 >
                   All
                 </button>
                 <button
                   onClick={() => setActiveTab("development")}
-                  className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${
-                    activeTab === "development"
-                      ? "bg-blue-600 text-white"
-                      : "bg-white text-gray-700 hover:bg-gray-100"
-                  }`}
+                  className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${activeTab === "development"
+                    ? "bg-blue-600 text-white"
+                    : "bg-white text-gray-700 hover:bg-gray-100"
+                    }`}
                 >
                   Development
                 </button>
